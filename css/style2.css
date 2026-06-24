@@ -1,0 +1,56 @@
+.app-bg-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+/* Login container: responsive and centered */
+.login-container {
+    background: rgba(240, 234, 238, 0.98);
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.10);
+    padding: 20px;
+    max-width: 360px;
+    width: 100%;
+    margin: 0 12px;
+    box-sizing: border-box;
+}
+
+.login-logo {
+    height: 80px;
+    width: auto;
+    display: block;
+    margin: 0 auto 16px;
+}
+
+.form-label { font-weight: 200; }
+
+.login-container .form-control {
+    min-height: 42px;
+    font-size: 14px;
+    padding: 8px 10px;
+}
+
+.login-container .btn-primary {
+    padding: 10px 12px;
+    font-weight: 700;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+}
+
+.login-container .btn-primary:focus,
+.login-container .form-control:focus {
+    box-shadow: 0 0 0 0.18rem rgb(224, 225, 228);
+    border-color: #667eea;
+}
+
+@media (max-width: 576px) {
+    .login-container {
+        padding: 16px;
+        border-radius: 12px;
+        margin: 0 10px;
+    }
+    .login-logo { height: 42px; margin-bottom: 12px; }
+    .login-container .form-control { font-size: 13px; }
+    .login-container .btn-primary { padding: 10px; }
+}

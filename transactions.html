@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alke Wallet - Historial de Transacciones</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style6.css">
+</head>
+
+<body class="app-bg-gradient">
+
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container-fluid">
+            <div class="navbar-brand d-flex align-items-center gap-2">
+                <img src="img/logoaw.png" alt="Alke Logo" class="logo">
+                <span>AW</span>
+            </div>
+
+            <button type="button" class="btn btn-outline-light" id="backButton">
+                <i class="bi bi-arrow-left"></i> Volver
+            </button>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+
+        <div class="mb-5">
+            <h1 class="display-5 fw-bold text-white mb-2">
+                Historial de Transacciones
+            </h1>
+
+            <p class="lead text-white-50">
+                Consulta todos tus movimientos financieros
+            </p>
+        </div>
+
+        <div class="row">
+
+            <!-- Ingresos -->
+            <div class="col-12 col-md-3 mb-3">
+                <div class="card text-center bg-white border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="card-title text-muted small">
+                            Ingresos
+                        </h6>
+
+                        <h3 id="ingresosTotal" class="text-success fw-bold">
+                            $0
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Egresos -->
+            <div class="col-12 col-md-3 mb-3">
+                <div class="card text-center bg-white border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="card-title text-muted small">
+                            Egresos
+                        </h6>
+
+                        <h3 id="egresosTotal" class="text-danger fw-bold">
+                            $0
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Saldo -->
+            <div class="col-12 col-md-3 mb-3">
+                <div class="card text-center bg-white border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="card-title text-muted small">
+                            Saldo
+                        </h6>
+
+                        <h3 id="saldoTotal" class="text-primary fw-bold">
+                            $0
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="col-12 col-md-3 mb-3">
+                <div class="card text-center bg-white border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="card-title text-muted small">
+                            Transacciones
+                        </h6>
+
+                        <h3 id="cantidadTransacciones" class="text-info fw-bold">
+                            0
+                        </h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Historial -->
+        <div class="mt-5">
+
+            <h5 class="text-white fw-bold mb-4">
+                Últimas Transacciones
+            </h5>
+
+            <div class="transaction-list" id="transactionList">
+
+               
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/transactions.js"></script>

@@ -1,0 +1,50 @@
+﻿.send-page {
+    min-height: 100vh;
+}
+
+.app-bg-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.send-card {
+    max-width: 500px;
+    width: 100%;
+}
+
+.form-container {
+    background: rgba(239, 235, 240, 0.96);
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    padding: 36px;
+}
+
+.logo {
+    height: 72px;
+    width: auto;
+    display: block;
+    margin: 0 auto 24px;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    color: #d697c6;
+    padding: 13px 0;
+    font-weight: 700;
+    border-radius: 12px;
+}
+
+.btn-submit:hover {
+    background: linear-gradient(135deg, #5b6be3 0%, #6f4bab 100%);
+}
+
+@media (max-width: 576px) {
+    .form-container {
+        padding: 28px;
+    }
+}

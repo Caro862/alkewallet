@@ -1,0 +1,51 @@
+/* Estilos específicos para la página de depósito */
+.app-bg-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.deposit-page {
+    min-height: 100vh;
+}
+
+.deposit-card {
+    max-width: 500px;
+    width: 100%;
+}
+
+.form-container {
+    background: rgb(243, 234, 242);
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    padding: 36px;
+}
+
+.logo {
+    height: 72px;
+    width: auto;
+    display: block;
+    margin: 0 auto 24px;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    color: #ffffff;
+    padding: 13px 0;
+    font-weight: 700;
+    border-radius: 12px;
+}
+
+.btn-submit:hover {
+    background: linear-gradient(135deg, #5b6be3 0%, #6f4bab 100%);
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+@media (max-width: 576px) {
+    .form-container {
+        padding: 28px;
+    }
+}

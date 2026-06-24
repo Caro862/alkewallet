@@ -1,0 +1,77 @@
+/* Estilos específicos para la página de menú */
+.app-bg-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #b8a3ce 100%);
+    min-height: 100vh;
+}
+
+.navbar-custom {
+    background: rgb(247, 243, 248);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(231, 134, 194, 0.18);
+}
+
+.navbar-custom .navbar-brand {
+    color: #141313;
+    font-weight: 700;
+}
+
+.navbar-custom .navbar-brand span {
+    color: #211e1e;
+}
+
+.menu-logo {
+    height: 52px;
+    width: auto;
+}
+
+.card-menu {
+    border: none;
+    border-radius: 28px;
+    background: rgb(231, 225, 225);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.16);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-menu:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 32px 80px rgba(0, 0, 0, 0.2);
+}
+
+.menu-icon {
+    font-size: 2.6rem;
+    color: #635858;
+    margin-bottom: 1.1rem;
+}
+
+.card-menu h5,
+.card-menu p,
+.card-menu .btn {
+    color: #2c2929;
+}
+
+.card-menu .card-text {
+    color: rgba(26, 24, 24, 0.8);
+}
+
+.card-menu .btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #fbf9fd 100%);
+    border: none;
+    font-weight: 700;
+    padding: 0.85rem 1rem;
+    border-radius: 12px;
+}
+
+.card-menu .btn-primary:hover {
+    background: linear-gradient(135deg, #5b6be3 0%, #eeebf1 100%);
+}
+
+.text-white-50 {
+    color: rgba(28, 26, 26, 0.75) !important;
+}
+
+@media (max-width: 768px) {
+    .card-menu {
+        border-radius: 22px;
+    }
+}
